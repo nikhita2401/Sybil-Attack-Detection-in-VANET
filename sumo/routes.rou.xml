@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<routes>
+
+    <!-- VEHICLE TYPES -->
+    <vType id="normal" color="255,255,0" accel="2.0" decel="4.5" maxSpeed="20"/>
+    <vType id="attacker" color="255,0,0" accel="2.0" decel="4.5" maxSpeed="20"/>
+    <vType id="sybil" color="255,0,255" accel="2.0" decel="4.5" maxSpeed="20"/>
+
+    <!-- NORMAL TRAFFIC -->
+
+    <vehicle id="veh0" type="normal" depart="0.00">
+        <route edges="B2B1 B1B0 B0A0 A0A1"/>
+    </vehicle>
+
+    <vehicle id="veh1" type="normal" depart="5.00">
+        <route edges="A2B2 B2A2 A2A1"/>
+    </vehicle>
+
+    <!-- 🔴 ATTACKER (correct position and unique) -->
+    <vehicle id="attacker" type="attacker" depart="8.00">
+        <route edges="A2B2 B2B1 B1B2 B2C2 C2C1 C1B1 B1A1 A1A0"/>
+    </vehicle>
+
+    <vehicle id="veh2" type="normal" depart="10.00">
+        <route edges="C0B0 B0B1 B1B2 B2C2"/>
+    </vehicle>
+
+    <vehicle id="veh3" type="normal" depart="15.00">
+        <route edges="C1C2 C2B2 B2A2 A2A1 A1A0"/>
+    </vehicle>
+
+    <vehicle id="veh4" type="normal" depart="20.00">
+        <route edges="B1A1 A1B1 B1B0 B0A0 A0A1"/>
+    </vehicle>
+
+    <vehicle id="veh5" type="normal" depart="25.00">
+        <route edges="A2A1 A1B1 B1B2"/>
+    </vehicle>
+
+    <vehicle id="veh6" type="normal" depart="30.00">
+        <route edges="A0A1 A1B1"/>
+    </vehicle>
+
+    <vehicle id="veh7" type="normal" depart="35.00">
+        <route edges="B2B1 B1C1"/>
+    </vehicle>
+
+    <vehicle id="veh8" type="normal" depart="40.00">
+        <route edges="A2A1 A1B1 B1B2 B2A2"/>
+    </vehicle>
+
+    <vehicle id="veh9" type="normal" depart="45.00">
+        <route edges="C1B1 B1B0 B0A0 A0A1"/>
+    </vehicle>
+
+    <vehicle id="veh10" type="normal" depart="50.00">
+        <route edges="C1B1 B1B2 B2C2"/>
+    </vehicle>
+
+    <vehicle id="veh11" type="normal" depart="55.00">
+        <route edges="B0B1 B1A1 A1A2"/>
+    </vehicle>
+
+    <vehicle id="veh12" type="normal" depart="60.00">
+        <route edges="C2B2 B2B1 B1B0 B0B1"/>
+    </vehicle>
+
+    <vehicle id="veh13" type="normal" depart="65.00">
+        <route edges="A1A0"/>
+    </vehicle>
+
+    <vehicle id="veh14" type="normal" depart="70.00">
+        <route edges="C1C0 C0B0 B0B1 B1B2 B2A2"/>
+    </vehicle>
+
+</routes>
